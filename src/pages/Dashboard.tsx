@@ -6,8 +6,9 @@ import { MadeWithDyad } from "@/components/made-with-dyad";
 import { SidebarNav } from "@/components/SidebarNav";
 import FarmersTable from "@/components/FarmersTable";
 import OverviewChart from "@/components/OverviewChart";
-import FarmersDistributionChart from "@/components/FarmersDistributionChart"; // Import the new chart component
+import FarmersDistributionChart from "@/components/FarmersDistributionChart";
 import IllnessPredictionForm from "@/components/IllnessPredictionForm";
+import VetVisitsPage from "@/pages/VetVisitsPage"; // Import the new VetVisitsPage
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
 import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut } from "lucide-react";
@@ -83,7 +84,7 @@ const Dashboard: React.FC = () => {
             {/* Using a grid to display multiple charts side-by-side on larger screens */}
             <div className="grid gap-6 md:grid-cols-2">
               <OverviewChart />
-              <FarmersDistributionChart /> {/* Render the new chart here */}
+              <FarmersDistributionChart />
             </div>
           </div>
         );
@@ -126,14 +127,7 @@ const Dashboard: React.FC = () => {
           </div>
         );
       case "/dashboard/visits":
-        return (
-          <div className="space-y-6">
-            <h2 className="text-2xl font-bold tracking-tight">Vet Visit Scheduling</h2>
-            <p className="text-muted-foreground">
-              Schedule and manage visits for peravets and vets. (Requires backend)
-            </p>
-          </div>
-        );
+        return <VetVisitsPage />; // Render the new VetVisitsPage
       case "/dashboard/settings":
         return (
           <div className="space-y-6">
