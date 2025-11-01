@@ -12,6 +12,7 @@ import VetVisitsPage from "@/pages/VetVisitsPage";
 import MarketPriceChart from "@/components/MarketPriceChart";
 import ProductsPage from "@/pages/ProductsPage";
 import PigRecordsPage from "@/pages/PigRecordsPage"; // Import the new PigRecordsPage
+import KpiCards from "@/components/KpiCards"; // Import the new KpiCards component
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
 import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut, PawPrint } from "lucide-react"; // Replaced Pig with PawPrint icon
@@ -89,6 +90,7 @@ const Dashboard: React.FC = () => {
             <p className="text-muted-foreground">
               Here's an overview of your business operations.
             </p>
+            <KpiCards /> {/* Add the KPI cards here */}
             {/* Using a grid to display multiple charts side-by-side on larger screens */}
             <div className="grid gap-6 md:grid-cols-2">
               <OverviewChart />
