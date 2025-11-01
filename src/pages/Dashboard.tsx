@@ -11,12 +11,13 @@ import IllnessPredictionForm from "@/components/IllnessPredictionForm";
 import VetVisitsPage from "@/pages/VetVisitsPage";
 import MarketPriceChart from "@/components/MarketPriceChart";
 import ProductsPage from "@/pages/ProductsPage";
-import PigRecordsPage from "@/pages/PigRecordsPage"; // Import the new PigRecordsPage
-import KpiCards from "@/components/KpiCards"; // Import the new KpiCards component
-import OffersPage from "@/pages/OffersPage"; // Import the new OffersPage
+import PigRecordsPage from "@/pages/PigRecordsPage";
+import KpiCards from "@/components/KpiCards";
+import OffersPage from "@/pages/OffersPage";
+import BusinessIndexPage from "@/pages/BusinessIndexPage"; // Import the new BusinessIndexPage
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
-import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut, PawPrint, Gift } from "lucide-react"; // Added Gift icon
+import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut, PawPrint, Gift, TrendingUp } from "lucide-react"; // Added TrendingUp icon
 import { supabase } from "@/lib/supabaseClient";
 import { showSuccess, showError } from "@/utils/toast";
 
@@ -57,9 +58,14 @@ const sidebarNavItems = [
     icon: CalendarDays,
   },
   {
-    title: "Offers", // New sidebar item for Offers
+    title: "Offers",
     href: "/dashboard/offers",
-    icon: Gift, // Using the Gift icon
+    icon: Gift,
+  },
+  {
+    title: "Business Index", // New sidebar item for Business Index
+    href: "/dashboard/business-index",
+    icon: TrendingUp, // Using the TrendingUp icon
   },
   {
     title: "Settings",
@@ -139,8 +145,10 @@ const Dashboard: React.FC = () => {
         return <ProductsPage />;
       case "/dashboard/visits":
         return <VetVisitsPage />;
-      case "/dashboard/offers": // New case for Offers page
+      case "/dashboard/offers":
         return <OffersPage />;
+      case "/dashboard/business-index": // New case for Business Index page
+        return <BusinessIndexPage />;
       case "/dashboard/settings":
         return (
           <div className="space-y-6">
