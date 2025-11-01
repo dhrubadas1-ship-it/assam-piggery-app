@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
 import { showSuccess, showError } from "@/utils/toast";
 
 interface AddPigFormProps {
-  onAddPig: (pig: { id: string; breed: string; birthDate: Date; initialWeight: number; status: string }) => void;
+  onAddPig: (pig: { id: string; breed: string; birthDate: Date; initialWeight: number; status: string; farmerName: string }) => void;
 }
 
 const AddPigForm: React.FC<AddPigFormProps> = ({ onAddPig }) => {
@@ -21,6 +21,7 @@ const AddPigForm: React.FC<AddPigFormProps> = ({ onAddPig }) => {
   const [breed, setBreed] = useState<string>("");
   const [birthDate, setBirthDate] = useState<Date | undefined>(undefined);
   const [initialWeight, setInitialWeight] = useState<string>("");
+  const [farmerName, setFarmerName] = useState<string>(""); // New state for farmer name
   const [loading, setLoading] = useState<boolean>(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -29,7 +30,7 @@ const AddPigForm: React.FC<AddPigFormProps> = ({ onAddPig }) => {
 
     const parsedWeight = parseFloat(initialWeight);
 
-    if (!pigId || !breed || !birthDate || isNaN(parsedWeight) || parsedWeight <= 0) {
+    if (!pigId || !breed || !birthDate || isNaN(parsedWeight) || parsedWeight <= 0 || !farmerName) {
       showError("Please fill in all fields with valid values.");
       setLoading(false);
       return;
@@ -45,6 +46,7 @@ const AddPigForm: React.FC<AddPigFormProps> = ({ onAddPig }) => {
         birthDate,
         initialWeight: parsedWeight,
         status: "Healthy", // Default status
+        farmerName: farmerName, // Include farmer name
       });
       showSuccess("Pig record added successfully!");
 
@@ -53,6 +55,7 @@ const AddPigForm: React.FC<AddPigFormProps> = ({ onAddPig }) => {
       setBreed("");
       setBirthDate(undefined);
       setInitialWeight("");
+      setFarmerName(""); // Clear farmer name
     } catch (error) {
       console.error("Error adding pig record:", error);
       showError("Failed to add pig record. Please try again.");
@@ -129,6 +132,17 @@ const AddPigForm: React.FC<AddPigFormProps> = ({ onAddPig }) => {
                 placeholder="e.g., 10.5"
                 value={initialWeight}
                 onChange={(e) => setInitialWeight(e.target.value)}
+                required
+                disabled={loading}
+              />
+            </div>
+            <div className="flex flex-col space-y-1.5">
+              <Label htmlFor="farmerName">Farmer Name</Label>
+              <Input
+                id="farmerName"
+                placeholder="e.g., Ramesh Singh"
+                value={farmerName}
+                onChange={(e) => setFarmerName(e.target.value)}
                 required
                 disabled={loading}
               />

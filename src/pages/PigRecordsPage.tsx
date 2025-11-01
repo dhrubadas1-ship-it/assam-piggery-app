@@ -15,16 +15,17 @@ interface PigRecord {
   birthDate: Date;
   initialWeight: number;
   status: string;
+  farmerName: string; // Added farmerName to the interface
 }
 
 const PigRecordsPage: React.FC = () => {
   const [pigRecords, setPigRecords] = useState<PigRecord[]>([
-    { id: "PIG001", breed: "Large White", birthDate: new Date("2023-01-15"), initialWeight: 12.5, status: "Healthy" },
-    { id: "PIG002", breed: "Duroc", birthDate: new Date("2023-02-20"), initialWeight: 10.2, status: "Healthy" },
-    { id: "PIG003", breed: "Landrace", birthDate: new Date("2023-03-10"), initialWeight: 11.8, status: "Vaccinated" },
+    { id: "PIG001", breed: "Large White", birthDate: new Date("2023-01-15"), initialWeight: 12.5, status: "Healthy", farmerName: "Ramesh Singh" },
+    { id: "PIG002", breed: "Duroc", birthDate: new Date("2023-02-20"), initialWeight: 10.2, status: "Healthy", farmerName: "Priya Sharma" },
+    { id: "PIG003", breed: "Landrace", birthDate: new Date("2023-03-10"), initialWeight: 11.8, status: "Vaccinated", farmerName: "Amit Kumar" },
   ]);
 
-  const handleAddPig = (newPigData: { id: string; breed: string; birthDate: Date; initialWeight: number; status: string }) => {
+  const handleAddPig = (newPigData: { id: string; breed: string; birthDate: Date; initialWeight: number; status: string; farmerName: string }) => {
     setPigRecords((prevRecords) => [...prevRecords, newPigData].sort((a, b) => a.birthDate.getTime() - b.birthDate.getTime()));
   };
 
@@ -55,6 +56,7 @@ const PigRecordsPage: React.FC = () => {
                       <TableHead>Breed</TableHead>
                       <TableHead>Birth Date</TableHead>
                       <TableHead>Initial Weight (kg)</TableHead>
+                      <TableHead>Farmer Name</TableHead> {/* New TableHead */}
                       <TableHead>Status</TableHead>
                     </TableRow>
                   </TableHeader>
@@ -65,6 +67,7 @@ const PigRecordsPage: React.FC = () => {
                         <TableCell>{pig.breed}</TableCell>
                         <TableCell>{format(pig.birthDate, "PPP")}</TableCell>
                         <TableCell>{pig.initialWeight.toFixed(1)}</TableCell>
+                        <TableCell>{pig.farmerName}</TableCell> {/* New TableCell */}
                         <TableCell>
                           <Badge variant={pig.status === "Healthy" ? "default" : "secondary"}>
                             {pig.status}
