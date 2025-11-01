@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } => "react-router-dom";
 import { MadeWithDyad } from "@/components/made-with-dyad";
 import { SidebarNav } from "@/components/SidebarNav";
 import FarmersTable from "@/components/FarmersTable";
@@ -11,9 +11,10 @@ import IllnessPredictionForm from "@/components/IllnessPredictionForm";
 import VetVisitsPage from "@/pages/VetVisitsPage";
 import MarketPriceChart from "@/components/MarketPriceChart";
 import ProductsPage from "@/pages/ProductsPage";
+import PigRecordsPage from "@/pages/PigRecordsPage"; // Import the new PigRecordsPage
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
-import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut } from "lucide-react";
+import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut, Pig } from "lucide-react"; // Import Pig icon
 import { supabase } from "@/lib/supabaseClient";
 import { showSuccess, showError } from "@/utils/toast";
 
@@ -27,6 +28,11 @@ const sidebarNavItems = [
     title: "Farmers",
     href: "/dashboard/farmers",
     icon: Users,
+  },
+  {
+    title: "Pig Records", // New sidebar item
+    href: "/dashboard/pig-records",
+    icon: Pig, // Using the Pig icon
   },
   {
     title: "Illness Prediction",
@@ -100,6 +106,8 @@ const Dashboard: React.FC = () => {
             <FarmersTable />
           </div>
         );
+      case "/dashboard/pig-records": // New case for Pig Records
+        return <PigRecordsPage />;
       case "/dashboard/illness":
         return (
           <div className="space-y-6">
