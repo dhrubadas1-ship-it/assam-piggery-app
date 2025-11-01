@@ -10,7 +10,7 @@ import FarmersDistributionChart from "@/components/FarmersDistributionChart";
 import IllnessPredictionForm from "@/components/IllnessPredictionForm";
 import VetVisitsPage from "@/pages/VetVisitsPage";
 import MarketPriceChart from "@/components/MarketPriceChart";
-import ProductsPage from "@/pages/ProductsPage"; // Import the new ProductsPage
+import ProductsPage from "@/pages/ProductsPage";
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
 import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut } from "lucide-react";
@@ -121,7 +121,7 @@ const Dashboard: React.FC = () => {
           </div>
         );
       case "/dashboard/products":
-        return <ProductsPage />; {/* Render the new ProductsPage */}
+        return <ProductsPage />;
       case "/dashboard/visits":
         return <VetVisitsPage />;
       case "/dashboard/settings":
@@ -148,11 +148,14 @@ const Dashboard: React.FC = () => {
   return (
     <div className="space-y-6 p-10 pb-16 md:block">
       <div className="flex justify-between items-center space-y-0.5">
-        <div>
-          <h2 className="text-2xl font-bold tracking-tight">Assam Piggery App</h2>
-          <p className="text-muted-foreground">
-            Manage your pig farming business efficiently.
-          </p>
+        <div className="flex items-center gap-4">
+          <img src="/logo.png" alt="App Logo" className="h-10 w-10 object-contain" />
+          <div>
+            <h2 className="text-2xl font-bold tracking-tight">Assam Piggery App</h2>
+            <p className="text-muted-foreground">
+              Manage your pig farming business efficiently.
+            </p>
+          </div>
         </div>
         <Button variant="ghost" onClick={handleLogout} className="flex items-center">
           <LogOut className="mr-2 h-4 w-4" />
