@@ -19,30 +19,31 @@ const IllnessPredictionForm: React.FC = () => {
     setLoading(true);
     setPredictionResult(null); // Clear previous result
 
-    // In a real application, you would send this data to a backend API
-    // For now, we'll simulate a prediction
     try {
-      // Simulate API call delay
-      await new Promise((resolve) => setTimeout(resolve, 1500));
+      const response = await fetch("/api/predict_illness", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          temperature: parseFloat(temperature),
+          weight: parseFloat(weight),
+          feedIntake: parseFloat(feedIntake),
+        }),
+      });
 
-      // Basic placeholder logic for demonstration
-      const tempNum = parseFloat(temperature);
-      const weightNum = parseFloat(weight);
-      const feedNum = parseFloat(feedIntake);
+      const data = await response.json();
 
-      if (isNaN(tempNum) || isNaN(weightNum) || isNaN(feedNum)) {
-        showError("Please enter valid numbers for all fields.");
-        setPredictionResult("Invalid input. Please check your values.");
-      } else if (tempNum > 39.5 || weightNum < 10 || feedNum < 0.5) {
-        setPredictionResult("High probability of illness. Consider veterinary check-up.");
+      if (response.ok) {
+        setPredictionResult(data.prediction);
         showSuccess("Prediction generated!");
       } else {
-        setPredictionResult("Low probability of illness. Pig appears healthy.");
-        showSuccess("Prediction generated!");
+        showError(data.error || "Failed to get prediction from backend.");
+        setPredictionResult(data.error || "Error during prediction.");
       }
     } catch (error) {
       console.error("Prediction error:", error);
-      showError("Failed to get prediction. Please try again.");
+      showError("Failed to connect to prediction service. Please try again.");
       setPredictionResult("Error during prediction.");
     } finally {
       setLoading(false);
