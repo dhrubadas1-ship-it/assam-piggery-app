@@ -6,6 +6,7 @@ import { MadeWithDyad } from "@/components/made-with-dyad";
 import { SidebarNav } from "@/components/SidebarNav";
 import FarmersTable from "@/components/FarmersTable";
 import OverviewChart from "@/components/OverviewChart";
+import IllnessPredictionForm from "@/components/IllnessPredictionForm"; // Import the new component
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button"; // Import Button
 import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut } from "lucide-react"; // Import LogOut icon
@@ -96,8 +97,9 @@ const Dashboard: React.FC = () => {
           <div className="space-y-6">
             <h2 className="text-2xl font-bold tracking-tight">Illness Prediction</h2>
             <p className="text-muted-foreground">
-              This section will provide predictions for pig illnesses. (Requires backend)
+              Enter details below to get a prediction on potential pig illnesses.
             </p>
+            <IllnessPredictionForm /> {/* Render the new component here */}
           </div>
         );
       case "/dashboard/market":
