@@ -8,7 +8,8 @@ import FarmersTable from "@/components/FarmersTable";
 import OverviewChart from "@/components/OverviewChart";
 import FarmersDistributionChart from "@/components/FarmersDistributionChart";
 import IllnessPredictionForm from "@/components/IllnessPredictionForm";
-import VetVisitsPage from "@/pages/VetVisitsPage"; // Import the new VetVisitsPage
+import VetVisitsPage from "@/pages/VetVisitsPage";
+import MarketPriceChart from "@/components/MarketPriceChart"; // Import the new MarketPriceChart
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
 import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut } from "lucide-react";
@@ -113,8 +114,9 @@ const Dashboard: React.FC = () => {
           <div className="space-y-6">
             <h2 className="text-2xl font-bold tracking-tight">Market Price Prediction</h2>
             <p className="text-muted-foreground">
-              Get insights into market prices for pigs. (Requires backend)
+              Get insights into market prices for pigs.
             </p>
+            <MarketPriceChart /> {/* Render the new MarketPriceChart */}
           </div>
         );
       case "/dashboard/products":
@@ -127,7 +129,7 @@ const Dashboard: React.FC = () => {
           </div>
         );
       case "/dashboard/visits":
-        return <VetVisitsPage />; // Render the new VetVisitsPage
+        return <VetVisitsPage />;
       case "/dashboard/settings":
         return (
           <div className="space-y-6">
