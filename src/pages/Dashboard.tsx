@@ -1,13 +1,16 @@
 "use client";
 
 import React from "react";
-import { useLocation } from "react-router-dom"; // Import useLocation
+import { useLocation, useNavigate } from "react-router-dom"; // Import useNavigate
 import { MadeWithDyad } from "@/components/made-with-dyad";
 import { SidebarNav } from "@/components/SidebarNav";
 import FarmersTable from "@/components/FarmersTable";
 import OverviewChart from "@/components/OverviewChart";
 import { Separator } from "@/components/ui/separator";
-import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings } from "lucide-react";
+import { Button } from "@/components/ui/button"; // Import Button
+import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut } from "lucide-react"; // Import LogOut icon
+import { supabase } from "@/lib/supabaseClient"; // Import supabase client
+import { showSuccess, showError } from "@/utils/toast";
 
 const sidebarNavItems = [
   {
@@ -48,11 +51,26 @@ const sidebarNavItems = [
 ];
 
 const Dashboard: React.FC = () => {
-  const location = useLocation(); // Use useLocation hook
-  const currentPath = location.pathname; // Get the current path from useLocation
+  const location = useLocation();
+  const navigate = useNavigate(); // Initialize useNavigate
+  const currentPath = location.pathname;
+
+  const handleLogout = async () => {
+    try {
+      const { error } = await supabase.auth.signOut();
+      if (error) {
+        showError(error.message);
+      } else {
+        showSuccess("Logged out successfully!");
+        navigate("/login"); // Redirect to login page after logout
+      }
+    } catch (error: any) {
+      showError(error.message);
+    }
+  };
 
   const renderContent = () => {
-    switch (currentPath) { // Use currentPath for switch
+    switch (currentPath) {
       case "/dashboard":
         return (
           <div className="space-y-6">
@@ -132,11 +150,17 @@ const Dashboard: React.FC = () => {
 
   return (
     <div className="space-y-6 p-10 pb-16 md:block">
-      <div className="space-y-0.5">
-        <h2 className="text-2xl font-bold tracking-tight">Assam Piggery App</h2>
-        <p className="text-muted-foreground">
-          Manage your pig farming business efficiently.
-        </p>
+      <div className="flex justify-between items-center space-y-0.5">
+        <div>
+          <h2 className="text-2xl font-bold tracking-tight">Assam Piggery App</h2>
+          <p className="text-muted-foreground">
+            Manage your pig farming business efficiently.
+          </p>
+        </div>
+        <Button variant="ghost" onClick={handleLogout} className="flex items-center">
+          <LogOut className="mr-2 h-4 w-4" />
+          Logout
+        </Button>
       </div>
       <Separator className="my-6" />
       <div className="flex flex-col space-y-8 lg:flex-row lg:space-x-12 lg:space-y-0">
