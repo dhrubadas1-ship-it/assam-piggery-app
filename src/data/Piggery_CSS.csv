@@ -1,0 +1,154 @@
+Farmer Name (from B),Sl.No,Farmer Name,Contact No.,Trained or Not,Village,Total No of Pigs,Male,Female,Female Pregnant,Female Normal,Piglets,Khasi,Breed,Pig Age,Current Weight (kg),Piglet Age (days/months),Purpose (For Meat / For Piglet),How many piglets per birth,How many survive,How many die,Which feed is given at time of pregnancy,feed and quantity given to during pregency,Feed types available (kochhu/tuhguri/mera/others),Feed quantity by age (0-2mo),Feed quantity by age (2-3mo),Feed quantity by age (3-6mo),Feed quantity by age (6mo+),Cost of feed (in a month),Time consumed collecting feed (mins),Number of people involved in collecting feed,Vaccination given (Yes/No),vaccinated day,Vaccination details (vaccine name / age given / how many doses),Vaccination gap (days between doses),Deworming given (Yes/No),Deworm given date,Deworming details (drug name / age given / how many doses),Deworming gap (days between doses),Selling Age (months),Weight at selling (kg),Selling cost (per pig),Diseases observed (list),Type of Disease (acute/chronic),Survive/Die after disease,Veterinary care cost,Farmer ID,Pig Count,Age (months),Birth Date,Stage,Avg Weight (kg),Vaccination Status,Deworming Date,Last Mortality Count (30d),Housing Issues,Water Source Issues,Symptoms/Notes
+Dimbeswar Swargiary,1,Dimbeswar Swargiary,,Trained,Ojuli Rongagora,1,,,,,,1,Local,9 monthss,25,,Meat,2,0,2,"Kochu, Tuhguri, Mera, Waste food",,"Kochu, Tuhguri, Mera, Waste food",,,,,800,45,,no,,,,yes,,,,7,65,19000,Viral Fever,Chronic,Die,0,F001,1,7,2025-04-01,Finisher (6–9),53,Unknown,2025-10-21,0,No,No,
+Gobla Basumatary,2,Gobla Basumatary,,Trained,Ojuli Rongagora,4,1,,,,,,Local,4 months,25,,Meat,7,6,1,,,"Kochu, Tuhguri, Mera, Waste food",,,,,3000,60,2,no,,,,yes,,,,7,45,,Weekness,Chronic,Die,500,F002,4,7,2025-04-01,Finisher (6–9),54.9,Unknown,2025-07-16,0,No,No,
+,,,,,,,,,,1,,,Local,6 months,35,,Piglet,,,,,,"Kochu, Tuhguri, Mera, Waste food",,,,,,,,no,,,,yes,,,,,,,,,,,F003,1,9,2025-02-01,Finisher (9–12),88,Unknown,2025-06-12,0,No,No,
+,,,,,,,,,,1,,,Local,6months,35,,Piglet,,,,,,"Kochu, Tuhguri, Mera, Waste food",,,,,,,,no,,,,yes,,,,,,,,,,,F004,8,8,2025-03-01,Finisher (6–9),58.2,Unknown,2025-07-08,0,No,No,
+,,,,,,,,,,1,,,Local,6months,40,,Piglet,,,,,,"Kochu, Tuhguri, Mera, Waste food",,,,,,,,no,,,,yes,,,,,,,,,,,F005,7,8,2025-03-01,Finisher (6–9),45.6,Unknown,2025-07-05,0,No,No,
+Luaithu Swargiary,3,Luaithu Swargiary,,No,Ojuli Rongagora,2,,,,1,,,Local,3 months,15,,Piglet,7,7,Mother pig,"Kochu, Tuhguri, Mera, Waste food",,"Kochu, Tuhguri, Mera, Waste food",,,,,500,30,2,no,,,,yes,,,,2.5,10,3500,Viral Fever,Chronic,Die,250,F006,2,2.5,2025-09-01,Grower (2–3),18.6,Unknown,2025-07-10,0,No,No,
+,,,,,,,,,,,,1,Local,3 months,15,,Meat,,,,,,,,,,,,,,no,,,,yes,,,,,,,,,,,F007,5,9,2025-02-01,Finisher (9–12),97.4,Unknown,2025-06-12,0,No,No,diarrhea
+Thajen Basumatary,4,Thajen Basumatary,,No,Ojuli Rongagora,1,,,1,,,,Local,6 months,45,,Piglet,,,,,,"Kochu, Tuhguri, Mera, Waste food",,,,,500,30,2,no,,,,yes,,,,3,10,,no,,,200,F008,1,3,2025-08-01,Grower (3–6),23.5,Unknown,2025-06-19,0,No,No,cough
+Furdan Basumatary,5,Furdan Basumatary,,No,Ojuli Rongagora,2,,,1,,,,Local,12 months,50,,Piglet,9,9,0,"Kochu, Tuhguri, Mera, Waste food",,"Kochu, Tuhguri, Mera, Waste food",,,,,500,40,2,yes,,,,yes,,,,1,15,4000,no,,,200,F009,2,1,2025-10-01,Piglet (0–2),9.3,Unknown,2025-09-30,0,No,No,lameness
+,,,,,,,,,,1,,,Local,3 months,15,,Piglet,,,,,,,,,,,,,,no,,,,yes,,,,,,,,,,,F010,5,6,2025-05-01,Finisher (6–9),48.3,Unknown,2025-06-04,0,No,No,cough
+Lankeswar Daimary,6,Lankeswar Daimary,,No,Ojuli Rongagora,14,1,,,,,,Local,12 months,40,,meat,11,11,0,Breader(4000),,"Kochu, Tuhguri, Mera, Waste food",,,,,1600,60,4,yes,,,,yes,,,,2,10,4000,no,,,300,F011,14,2,2025-09-01,Grower (2–3),17.4,Unknown,2025-07-23,0,No,No,
+,,,,,,,,,1,,,,Local,24 months,55,,piglet,,,,,,,,,,,,,,yes,,,,yes,,,,,,,,,,,F012,9,7,2025-04-01,Finisher (6–9),53.4,Unknown,2025-08-29,0,No,No,lameness
+,,,,,,,,,,1,,,Local,12 months,40,,Piglet,,,,,,,,,,,,,,yes,,,,yes,,,,,,,,,,,F013,1,4,2025-07-01,Grower (3–6),36.5,Unknown,2025-07-27,0,No,No,
+,,,,,,,,,,,11,,,,10,2 Months,Both,,,,,,,,,,,,,,yes,,,,yes,,,,,,,,,,,F014,7,3,2025-08-01,Grower (3–6),38.2,Unknown,2025-05-11,0,No,No,diarrhea
+Bongka Rangmo,7,Bongka Rangmo,,Trained,Nishi Rongagora,4,,,1,,,,local,1 year,60,,Piglet,,4,4,0,,"Kochu, Tuhguri, Waste food",,,,,1000,30,2,no,,,,no,,,,2,15,4000,Deworm,Acute,survive,,F015,4,2,2025-09-01,Grower (2–3),18.1,Unknown,2025-05-30,0,No,No,
+,,,,,,,,,,1,,,local,9 months,40,,Piglet,,,,,,,,,,,,,,no,,,,,,,,,,,,,,,F016,3,8,2025-03-01,Finisher (6–9),48.2,Unknown,2025-06-03,0,No,No,
+,,,,,,,,,,,,1,local,4 months,20,,Meat,,,,,,,,,,,,,,no,,,,,,,,,,,,,,,F017,1,6,2025-05-01,Finisher (6–9),72.5,Unknown,2025-08-05,0,No,No,
+,,,,,,,,,,,,1,local,4 months,20,,Meat,,,,,,,,,,,,,,no,,,,,,,,,,,,,,,F018,6,7,2025-04-01,Finisher (6–9),51.9,Unknown,2025-06-11,0,No,No,fever
+Krishki Sagma,8,Krishki Sagma,,Trained,Garo Gaon,1,,1,,,,,Hampshire,3 months,25,,Meat,,,,,,"Koshu,Bhusi,Waste food or vegitable",,,,,1500,60,2,no,,,,yes,,,,,,,no,,,100,F019,1,8,2025-03-01,Finisher (6–9),46.1,Unknown,2025-08-18,0,No,No,diarrhea
+Bijuli Sangma,9,Bijuli Sangma,,Trained,Garo Gaon,1,,1,,,,,Local,6months,45,,Meat,,,,,,"Koshu,Bhusi,Waste food or vegitable, Banana Tree",,,,,1300,60,2,no,,,,no,,,,2,10,4000,Leg fracture during Pregnancy,Chronic,survive,300,F020,1,2,2025-09-01,Grower (2–3),16.4,Unknown,2025-06-28,0,No,No,cough
+Bilish Sangma,10,Bilish Sangma,,Trained,Garo Gaon,1,,1,,,,,Local,7 months,45,,Meat,,,,,,"Koshu,Bhusi,Waste food or vegitable, Rice, Papaya, Banana Tree",,,,,200,30,1,no,,,,no,,,,6,45,14000,no,,,0,F021,1,6,2025-05-01,Finisher (6–9),56.1,Unknown,2025-07-06,0,No,No,
+Malati Boro,11,Malati Boro,,Trained,Samloga,2,,,,1,,,Hampshire,3 months,25,,Meat,,,,,,"Koshu,Tuhguri,Waste food or vegitable, Mera",,,,,1300,45,2,no,,,,,,,,,,,,,,50,F022,2,7,2025-04-01,Finisher (6–9),69.9,Unknown,2025-09-10,0,No,No,cough
+,,,,,,,,,,1,,,Hampshire,3 months,25,,Meat,,,,,,,,,,,,,,,,,,yes,,,,6,50,12000,no,,,,F023,10,6,2025-05-01,Finisher (6–9),69.2,Unknown,2025-09-07,0,No,No,lameness
+Babu Rachak,12,Babu Rachak,,Trained,Nishi Rongagora,3,,,,,,1,Local,4months,25,,Meat,,,,"Kosu, Tuhguri, Mera, Waste food and vegetable",,"Kosu, Tuhguri, Mera, Waste food and vegetable",,,,,1000,180,2,no,,,,yes,,,,,,,,,,0,F024,3,7,2025-04-01,Finisher (6–9),54.5,Unknown,2025-10-12,0,No,No,
+,,,,,,,,,1,,,,Local,9months,40,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F025,8,7,2025-04-01,Finisher (6–9),73.6,Unknown,2025-09-29,0,No,No,
+,,,,,,,,,1,,,,Local,18 months,55,,Piglet,,,,,,,,,,,,,,,,,,no,,,,10,70,24000,no,,,,F026,8,10,2025-01-01,Finisher (9–12),82.3,Unknown,2025-08-10,0,No,No,lameness
+Simiyang Bayeng,13,Simiyang Bayeng,,Trained,Nishi Rongagora,5,,,,,,1,Local,4 months,20,,Meat,,,,"Kosu, Tuhguri, Mera, Waste food and vegetable",,"Kosu, Tuhguri, Mera, Waste food and vegetable",,,,,500,240,2,no,,,,,,,,,,,,,,0,F027,5,5,2025-06-01,Grower (3–6),32.9,Unknown,2025-08-02,0,No,No,fever
+,,,,,,,,,,,,1,Local,4 months,20,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F028,8,2,2025-09-01,Grower (2–3),14,Unknown,2025-09-24,0,No,No,
+,,,,,,,,,,,,1,Local,5 months,25,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F029,8,6,2025-05-01,Finisher (6–9),73.1,Unknown,2025-08-13,0,No,No,cough
+,,,,,,,,,1,,,,Local,18 months,50,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F030,6,4,2025-07-01,Grower (3–6),24.1,Unknown,2025-07-12,0,No,No,
+,,,,,,,,,1,,,,Local,18 months,60,,Piglet,,,,,,,,,,,,,,,,,,yes,,,,8,40,9000,no,,,,F031,2,8,2025-03-01,Finisher (6–9),46.3,Unknown,2025-09-13,0,No,No,
+Sampa Wage,14,Sampa Wage,,Trained,Nishi Rongagora,4,,,1,,,,Local,24 months,80,,Piglet,,,,"Kosu, Sapor, Mera, Waste Food & Vegetable",,"Kosu, Sapor, Mera, Waste Food & Vegetable",,,,,2000,240,2,NO,,,,yes,,,,8,65,19000,no,,,50,F032,4,8,2025-03-01,Finisher (6–9),58.1,Unknown,2025-08-26,0,No,No,fever
+,,,,,,,,,,1,,,Local,12 months,70,,Meat,,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,F033,9,6,2025-05-01,Finisher (6–9),74.8,Unknown,2025-08-21,0,No,No,
+,,,,,,,,,,1,,,Local,4 months,20,,Meat,,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,F034,5,9,2025-02-01,Finisher (9–12),97.3,Unknown,2025-07-29,0,No,No,lameness
+,,,,,,,,,,,,1,Local,8 months,50,,Meat,,,,,,,,,,,,,,,,,,yes,,,,,,,,,,,F035,6,5,2025-06-01,Grower (3–6),38.7,Unknown,2025-08-21,0,No,No,
+Sule Rangmo,15,Sule Rangmo,,Trained,Nishi Rongagora,2,,,1,,,,Local,24 months,60,,Piglet,,,,"Kosu,Tuhguri, Mera, Waste Food & Vegetable",,"Kosu, Sapor, Mera, Waste Food & Vegetable",,,,,2000,240,2,no,,,,yes,,,,36,50,18000,,,,200,F036,2,36,2022-11-01,Adult (12+),153.4,Unknown,2025-06-19,0,No,No,
+,,,,,,,,,,1,,,Local,5 months,15,,Piglet,,,,,,"Kosu, Sapor, Mera, Waste Food & Vegetable",,,,,,,,,,,,,,,,,,,,,,,F037,4,3,2025-08-01,Grower (3–6),42.3,Unknown,2025-08-28,0,No,No,cough
+Dimbeswar Mech,16,Dimbeswar Mech,,No,Majuli Amloga,2,,,,1,,,Local,6 months,40,,Piglet,,,,,,"Kosu,Tuhguri, Mera, Waste Food & Vegetable",,,,,1400,240,2,no,,,,,,,,6,55,12000,,,,100,F038,2,6,2025-05-01,Finisher (6–9),60.6,Unknown,2025-08-10,0,No,No,diarrhea
+,,,,,,,,,,1,,,Local,6 months,35,,Piglet,,,,,,"Kosu,Tuhguri, Mera, Waste Food & Vegetable",,,,,,,,,,,,yes,,,,6,45,9000,,,,,F039,2,6,2025-05-01,Finisher (6–9),54.5,Unknown,2025-08-19,0,No,No,
+Indeswar Mecch,17,Indeswar Mecch,,Trained,Majuli Amloga,2,,,,1,,,Local,6 month,40,,Piglet,,,,,,"Kosu,Tuhguri, Mera, Waste Food & Vegetable,Sapor",,,,,1400,240,2,no,,,,yes,,,,6,55,12000,,,,,F040,2,6,2025-05-01,Finisher (6–9),68.2,Unknown,2025-09-21,0,No,No,lameness
+,,,,,,,,,,1,,,Local,6 month,35,,Piglet,,,,,,,,,,,,,,no,,,,yes,,,,6,45,9000,NO,,,150,F041,10,6,2025-05-01,Finisher (6–9),64.8,Unknown,2025-06-28,0,No,No,diarrhea
+Bilan Basumatary,18,Bilan Basumatary,,Trained,Samloga,2,,,,1,,,Local,2.5 month,20,,Piglet,,,,,,"Kosu, Polish Tuhguri,Waste Food,Mera",,,,,1000,240,2,no,,,,yes,,,,5,50,9000,NO,,,50,F042,2,5,2025-06-01,Grower (3–6),29.3,Unknown,2025-09-12,0,No,No,
+,,,,,,,,,,1,,,Local,2.5 month,20,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F043,8,5,2025-06-01,Grower (3–6),22.4,Unknown,2025-09-02,0,No,No,
+Dewaram Swargiary,19,Dewaram Swargiary,,Trained,Bakula Salbari,29,1,,,,,,Hampshire & Cross,10 month,50,,Piglet,22,18,4,"Bhusi, Breeder",,"Bhusi, Grower, Starter, Mera",,,,,11400,360,2,no,,,,yes,,,,5,50,9000,no,,,1100,F044,29,5,2025-06-01,Grower (3–6),38.7,Unknown,2025-06-10,0,No,No,cough
+,,,,,,,1,,,,,,,4 month,20,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F045,7,5,2025-06-01,Grower (3–6),26.6,Unknown,2025-05-14,0,No,No,lameness
+,,,,,,,,,1,,,,,24 month,70,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F046,5,8,2025-03-01,Finisher (6–9),73.1,Unknown,2025-06-30,0,No,No,fever
+,,,,,,,,,1,,,,,24 month,70,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F047,9,7,2025-04-01,Finisher (6–9),52.2,Unknown,2025-05-20,0,No,No,cough
+,,,,,,,,,1,,,,,12 month,80,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F048,6,9,2025-02-01,Finisher (9–12),78.1,Unknown,2025-05-30,0,No,No,
+,,,,,,,,,1,,,,,24 month,70,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F049,5,8,2025-03-01,Finisher (6–9),69.9,Unknown,2025-08-02,0,No,No,
+,,,,,,,,,,1,,,,36 month,75,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F050,5,6,2025-05-01,Finisher (6–9),49.6,Unknown,2025-06-14,0,No,No,cough
+,,,,,,,,,,1,,,,10 month,65,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F051,3,9,2025-02-01,Finisher (9–12),79.5,Unknown,2025-08-28,0,No,No,
+,,,,,,,,,,1,,,,10 month,55,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F052,1,4,2025-07-01,Grower (3–6),35,Unknown,2025-08-05,0,No,No,cough
+,,,,,,,,,,,18,,,,10,2 month - 3 month,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F053,6,2,2025-09-01,Grower (2–3),19,Unknown,2025-07-23,0,No,No,
+,,,,,,,,,,,,1,,6 month,35,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F054,9,3,2025-08-01,Grower (3–6),24.9,Unknown,2025-05-12,0,No,No,
+,,,,,,,,,,,,1,,4 month,20,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F055,1,8,2025-03-01,Finisher (6–9),54.3,Unknown,2025-05-31,0,No,No,diarrhea
+Lohit Daimary,20,Lohit Daimary,,No,Bakula Salbari,9,,,,1,,,Hampshire Cross,18 months,50,,Piglet,8,8,0,"Bhusi,Mera,Waste Food/ Vegetables,Kosu",,,,,,,4320,300,2,no,,,,yes,,,,2,10,4000,no,,,100,F056,9,2,2025-09-01,Grower (2–3),18.2,Unknown,2025-07-31,0,No,No,
+,,,,,,,,,,,8,,,,8,45 days,both,,,,,,,,,,,,,,,,,,,,,,9,100,20000,,,,,F057,9,9,2025-02-01,Finisher (9–12),99.3,Unknown,2025-07-04,0,No,No,lameness
+Govinda Ramchiary,21,Govinda Ramchiary,,no,Bakula Salbari,18,,,1,,,,Local,24 months,75,,Piglet,18,18,0,"Bhusi,Mera,Waste Food/ Vegetables,Kosu",,"Bhusi,Mera,Waste Food/ Vegetables,Kosu",,,,,5960,300,2,no,,,,yes,,,,3,12,3000,no,,,150,F058,18,3,2025-08-01,Grower (3–6),32.5,Unknown,2025-09-18,0,No,No,fever
+,,,,,,,,,,1,,,Local,9 months,40,,Piglet,,,,,,,,,,,,,,,,,,,,,,9,35,20000,,,,,F059,9,9,2025-02-01,Finisher (9–12),78.6,Unknown,2025-06-08,0,No,No,diarrhea
+,,,,,,,,,,1,,,Local,9 months,35,,Piglet,,,,,,,,,,,,,,,,,,,,,,10,40,,,,,,F060,3,10,2025-01-01,Finisher (9–12),75.3,Unknown,2025-07-20,0,No,No,
+,,,,,,,,,,1,,,Local,12 months,45,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F061,7,6,2025-05-01,Finisher (6–9),51.9,Unknown,2025-07-24,0,No,No,cough
+,,,,,,,,,,,13,,Local,,8-15,3 month,Both,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F062,2,4,2025-07-01,Grower (3–6),23.3,Unknown,2025-06-14,0,No,No,
+,,,,,,,,,,,,1,Local,9 months,55,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F063,8,7,2025-04-01,Finisher (6–9),65.3,Unknown,2025-07-07,0,No,No,
+Moneswari Daimary,22,Moneswari Daimary,,Trained,Bakula Salbari,9,,,,1,,,Hampshire,18 months,50,,Piglet,19,13,6,"Bhusi,Mera,Waste Food/ Vegetables,Kosu, Sapor",,"Bhusi,Mera,Waste Food/ Vegetables,Kosu, Sapor",,,,,3000,60,2,no,,,,no,,,,2,10,3000,no,,,0,F064,9,2,2025-09-01,Grower (2–3),13,Unknown,2025-10-10,0,No,No,
+,,,,,,,,,,1,,,Hampshire,5 months,25,,Piglet,,,,,,,,,,,,,,,,,,They use Papaya & Papaya leaves for deworming,,,,9,45,18000,,,,,F065,8,9,2025-02-01,Finisher (9–12),87.7,Unknown,2025-09-04,0,No,No,lameness
+,,,,,,,,,,1,,,Hampshire,5 months,25,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F066,4,4,2025-07-01,Grower (3–6),37.4,Unknown,2025-09-22,0,No,No,
+,,,,,,,,,,,,1,Hampshire,8 months,35,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F067,1,8,2025-03-01,Finisher (6–9),62.4,Unknown,2025-06-20,0,No,No,fever
+,,,,,,,,,,,5,,Hampshire,,10,3 month,both,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F068,10,6,2025-05-01,Finisher (6–9),51,Unknown,2025-10-17,0,No,No,fever
+Budhbari Basumatary,23,Budhbari Basumatary,,Trained,Bakula Salbari,7,,,,1,,,Local,5 months,25,,Piglet,,,,"Bhusi,Mera,Waste Food/ Vegetables,Kosu",,"Bhusi,Mera,Waste Food/ Vegetables,Kosu",,,,,2500,60,2,no,,,,no,,,,9,50,14000,no,,,0,F069,7,9,2025-02-01,Finisher (9–12),95.1,Unknown,2025-09-18,0,No,No,
+,,,,,,,,,,1,,,Local,5 months,25,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F070,5,6,2025-05-01,Finisher (6–9),66.5,Unknown,2025-07-13,0,No,No,
+,,,,,,,,,,1,,,Local,5 months,25,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F071,9,5,2025-06-01,Grower (3–6),38.5,Unknown,2025-06-26,0,No,No,lameness
+,,,,,,,,,,,1,,Local,,15,3 Month,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F072,7,7,2025-04-01,Finisher (6–9),48.9,Unknown,2025-07-29,0,No,No,
+,,,,,,,,,,,,1,Local,5 months,25,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F073,8,6,2025-05-01,Finisher (6–9),48.7,Unknown,2025-05-29,0,No,No,
+,,,,,,,,,,,,1,Local,5 months,25,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F074,8,3,2025-08-01,Grower (3–6),43.2,Unknown,2025-05-19,0,No,No,lameness
+,,,,,,,,,,,,1,Local,5 months,25,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F075,2,3,2025-08-01,Grower (3–6),29.9,Unknown,2025-09-30,0,No,No,
+Dipali Basumatary,24,Dipali Basumatary,,Trained,Sijuguri,13,,,,1,,,Local,12 months,40,,Piglet,12,12,0,"Rice, Bhusi,kosu, Waste Vegetables",,"Rice, Bhusi,kosu, Waste Vegetables",,,,,3000,240,2,no,,,,no,,,,2,10,4000,,,,0,F076,13,2,2025-09-01,Grower (2–3),14.4,Unknown,2025-05-14,0,No,No,lameness
+,,,,,,,,,,,12,,Local,,10,2.5 months,both,,,,,,,,,,,,,,,,,,,,,,9,55,16000,,,,,F077,4,9,2025-02-01,Finisher (9–12),87.2,Unknown,2025-07-10,0,No,No,diarrhea
+Bhodeshwar Swargiary,25,Bhodeshwar Swargiary,,Trained,Sijuguri,1,,,1,,,,Local,11 months,45,,Piglet,8,0,8,"Rice,Mera, Bhusi,kosu, Waste Vegetables",,"Rice,Mera, Bhusi,kosu, Waste Vegetables",,,,,1500,180,2,no,,,,no,,,,,,,viral fever,chronic,Die,0,F078,1,12,2024-11-01,Adult (12+),139.8,Unknown,2025-07-06,0,No,No,
+Mongal Basumatary,26,Mongal Basumatary,,no,Sijuguri,1,,,,1,,,Local,4 months,15,4 month,Piglet,,,,"Bhusi, Kosu, waste vegetable, rice",,"Bhusi, Kosu, waste vegetable, rice",,,,,1000,120,2,no,,,,no,,,,,,,no,,,0,F079,1,10,2025-01-01,Finisher (9–12),98.9,Unknown,2025-10-06,0,No,No,lameness
+Umesh Boro,27,Umesh Boro,,Trained,Monijaroni,4,,,,1,,,Ghungru,8 months,50,,Piglet,,,,"Mera, Kosu, Bhusi",,"Mera, Kosu, Bhusi",,,,,2700,180,2,yes,,,,yes,,,,8,40,12000,no,,,500,F080,4,8,2025-03-01,Finisher (6–9),53.6,Unknown,2025-07-09,0,No,No,
+,,,,,,,,,,1,,,Ghungru,5 months,25,,Piglet,,,,,,,,,,,,,,,,,,,,,,12,55,20000,,,,,F081,5,12,2024-11-01,Adult (12+),155.5,Unknown,2025-06-21,0,No,No,fever
+,,,,,,,,,,1,,,Ghungru,3 months,20,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F082,5,8,2025-03-01,Finisher (6–9),45.7,Unknown,2025-07-16,0,No,No,
+,,,,,,,,,,,1,,Ghungru,2 monthss,10,,meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F083,1,5,2025-06-01,Grower (3–6),33.9,Unknown,2025-10-08,0,No,No,
+Diganta Boro,28,Diganta Boro,,No,Monijaroni,2,,,1,,,,Ghungru,15 months,65,,Piglet,11,11,0,"Mera, Kosu, Bhusi",,"Mera, Kosu, Bhusi",,,,,2300,180,2,no ,,,,yes,,,,3,15,3000,no,,,0,F084,2,3,2025-08-01,Grower (3–6),35.8,Unknown,2025-07-26,0,No,No,
+,,,,,,,,,,1,,,Ghungru,4 months,20,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F085,6,12,2024-11-01,Adult (12+),106.4,Unknown,2025-05-16,0,No,No,cough
+Seniram Boro,29,Seniram Boro,,no,Monijaroni,1,,,,1,,,Ghungru,4 months,15,,Piglet,,,,"Mera, Kosu, Bhusi",,"Mera, Kosu, Bhusi",,,,,1300,120,2,no,,,,yes,,,,,,,no,,,60,F086,1,9,2025-02-01,Finisher (9–12),78.5,Unknown,2025-06-22,0,No,No,
+Tulika Swargiyari,30,Tulika Swargiyari,,Trained,Banikhora,11,,,,1,,,Local Hampshire Cross,12 months,70,,Piglet,6,6,0,"Breeder,Bhusi",,"Starter,Grower,Finisher, Breeder, Bhusi",,,,,9000,,,yes,,,,yes,,,,,,,no,,,1500,F087,11,8,2025-03-01,Finisher (6–9),57.6,Unknown,2025-09-29,0,No,No,fever
+,,,,,,,,,,,6,,,,5,45 days,both,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F088,2,6,2025-05-01,Finisher (6–9),74,Unknown,2025-05-12,0,No,No,fever
+,,,,,,,,,,,,1,,8 months,60,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F089,8,5,2025-06-01,Grower (3–6),34.9,Unknown,2025-05-12,0,No,No,fever
+,,,,,,,,,,,,1,,8 months,60,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F090,7,3,2025-08-01,Grower (3–6),43.3,Unknown,2025-09-24,0,No,No,
+,,,,,,,,,,,,1,,8 months,60,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F091,10,10,2025-01-01,Finisher (9–12),95.1,Unknown,2025-06-08,0,No,No,
+,,,,,,,,,,,,1,,8 months,60,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F092,8,6,2025-05-01,Finisher (6–9),59,Unknown,2025-08-14,0,No,No,
+Mridul Basumatary,31,Mridul Basumatary,9101520050,Trained,Banikhora,7,1,,,,,,"Yorkshire,Hampshire cross,local",5 months,22,,Piglet,,,,,,"kochhu, tuhguri, mera, Waste vegetable,rice",,3kg,5kg,,4400,240,2,yes,45903,Classical swan Fever,one dose,yes,,2 doses per month,1 Week,8,50,24000,Loose motion & Weakness,Chronic,Die,300,F093,7,8,2025-03-01,Finisher (6–9),68.5,Unknown,2025-07-14,0,No,No,
+,,,,,,,,,1,,,,,15 months,100,,Piglet,,,,Breeder,15 kg,,,,,,,,,yes,45903,Classical swan Fever,,yes,,,,6,35,,,,,,F094,4,6,2025-05-01,Finisher (6–9),45.5,Unknown,2025-08-08,0,No,No,lameness
+,,,,,,,,,,1,,,,5 months,18,,Piglet,,,,,,,,,,,,,,yes,45903,Classical swan Fever,,yes,,,,6,30,,,,,,F095,10,6,2025-05-01,Finisher (6–9),48.3,Unknown,2025-06-11,0,No,No,
+,,,,,,,,,,1,,,,5 months,20,,Piglet,,,,,,,,,,,,,,yes,45903,Classical swan Fever,,yes,,,,,,,,,,,F096,5,4,2025-07-01,Grower (3–6),40.7,Unknown,2025-05-06,0,No,No,
+,,,,,,,,,,,,1,,5 months,25,,Meat,,,,,,,,,,,,,,yes,45903,Classical swan Fever,,yes,,,,,,,,,,,F097,4,5,2025-06-01,Grower (3–6),39.9,Unknown,2025-06-09,0,No,No,
+,,,,,,,,,,,,1,,5 months,25,,Meat,,,,,,,,,,,,,,yes,45903,Classical swan Fever,,yes,,,,,,,,,,,F098,10,7,2025-04-01,Finisher (6–9),52,Unknown,2025-05-17,0,No,No,
+,,,,,,,,,,,,1,,5 months,25,,Meat,,,,,,,,,,,,,,yes,45903,Classical swan Fever,,yes,,,,,,,,,,,F099,4,4,2025-07-01,Grower (3–6),33.3,Unknown,2025-05-15,0,No,No,
+Sobin Brahma,32,Sobin Brahma,6000943698,Trained,Banikhora,2,,,1,,,,Yorkshire Cross Ghungru,12 months,80,,Piglet,6,6,0,"Bhusi, Mera,kosu",7.5kg,  ,,,,,800,120,1,yes,45620,D-vem,,yes,45900,,,8,90,23500,viral fever,,survive,1800,F100,2,8,2025-03-01,Finisher (6–9),63.2,Unknown,2025-10-07,0,No,No,
+,,,,,,,,,1,,,,,18 months,95,,Piglet,,,,,,,,,,,,,,,45713,vitamin,,yes,45900,,,,,,,,,,F101,1,9,2025-02-01,Finisher (9–12),96.7,Unknown,2025-09-09,0,No,No,fever
+Praphula Dasumatary,33,Praphula Dasumatary,6900766715,Trained,Banikhora,4,1,,,,,,Hampshire Cross,12 months,35,,Piglet,7,6,1,"Mera, tuhguri, sapor, waste food",9 kg,,,,,1.5 kg,1400,120,2,no,,,,yes,"july,2025",,4 month,12,65,18000,fever,,1 Die,200,F102,4,12,2024-11-01,Adult (12+),136.2,Unknown,2025-06-22,0,No,No,diarrhea
+,,,,,,,,,,1,,,Hampshire Cross,5 months,20,,piglet,6,5,1,,,,,,,,,,,,,,,,,,,5,20,4500,,,,,F103,5,5,2025-06-01,Grower (3–6),30.3,Unknown,2025-07-14,0,No,No,
+,,,,,,,,,1,,,,Local,16 months,45,,piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F104,8,8,2025-03-01,Finisher (6–9),56.2,Unknown,2025-10-14,0,No,No,fever
+,,,,,,,,,,,1,,Hampshire Cross,15 months,100,,meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F105,2,8,2025-03-01,Finisher (6–9),57.8,Unknown,2025-10-06,0,No,No,
+Maesel Heron,34,Maesel Heron,9957122933,Trained,12 No Molangaon,5,1,,,,,,Hampshire,12 months,115,,Piglet,7,7,0,"Bhusi,Kosu,Sapor, Waste rice & Vegetables",9 kg,"Bhusi,Kosu,Sapor, Waste rice & Vegetables",,,6kg,9 kg,6450,180,2,yes,45737,,6 months,yes,45916,BandyKind Plus,15 days,9,60,13000,Fever,,Survive,700,F106,5,9,2025-02-01,Finisher (9–12),91.3,Unknown,2025-07-26,0,No,No,
+,,,,,,,,,1,,,,,18 months,110,,Piglet,,,,,,,,,,,,,,,,,,,,,,10,70,13000,,,,,F107,5,10,2025-01-01,Finisher (9–12),96.7,Unknown,2025-07-10,0,No,No,
+,,,,,,,,,,1,,,,5 months,30,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F108,2,6,2025-05-01,Finisher (6–9),58.6,Unknown,2025-09-24,0,No,No,fever
+,,,,,,,,,,,,1,,6 months,35,,meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F109,7,7,2025-04-01,Finisher (6–9),52.4,Unknown,2025-09-23,0,No,No,
+,,,,,,,,,,,,1,,6 months,40,,meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F110,5,7,2025-04-01,Finisher (6–9),52.1,Unknown,2025-10-01,0,No,No,
+Bijoy Kurti,35,Bijoy Kurti,7086652889,no,12 No Molangaon,1,,,,1,,,Hampshire,5 months,30,,Both,,,,,,"Kosu,Bhusi, Sapor, Rice",,,6kg,,2700,90,1,yes,45737,,6 months,yes,45928,,15 days,9,65,12000,Fever,,survive,400,F111,1,9,2025-02-01,Finisher (9–12),93.7,Unknown,2025-07-18,0,No,No,lameness
+Bisram Berla,36,Bisram Berla,8011948094,no,12 No Molangaon,1,,,,,,1,Hampshire,9 months,55,,meat,,,,,,"Kosu, Bhusi,Rice",,,,7 kg,1500,120,2,yes,,,,no,,,,9,55,11000,no,,,0,F112,1,9,2025-02-01,Finisher (9–12),95.4,Unknown,2025-10-21,0,No,No,fever
+Bilkan Nag,37,Bilkan Nag,9707059825,no,12 No Molangaon,2,,,,,,1,Hampshire,2 months,12,,Meat,,,,,,"kochhu, tuhguri, mera, Sapor",,1.5kg,,9 kg,4650,120,2,no,,,,yes,45916,,1 month,9,70,16000,Fever,,Die,50,F113,2,9,2025-02-01,Finisher (9–12),77.6,Unknown,2025-07-17,0,No,No,
+,,,,,,,,,,,,1,,7 months,50,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F114,4,7,2025-04-01,Finisher (6–9),47,Unknown,2025-08-03,0,No,No,
+Babita Mech,38,Babita Mech,8136088928,Trained,Majuli Amloga,3,1,,,,,,Nepal Cross,6 Months,35,,Piglet,11,9,2,"Sira Tuhguri, Polish Tuhguri, Rice, Waste Food, Papaya",2.5 kg,"Sira Tuhguri, Polish Tuhguri, Rice, Waste Food, Papaya",,,,4 kg,3000,120,2,yes,45748,,,yes,,,1 month,6,44,12000,no,,,300,F115,3,6,2025-05-01,Finisher (6–9),62.8,Unknown,2025-08-04,0,No,No,
+,,,,,,,,,,1,,,,6 Months,35,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F116,3,3,2025-08-01,Grower (3–6),23.7,Unknown,2025-06-29,0,No,No,fever
+,,,,,,,,,,,,1,,6 Months,35,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F117,6,6,2025-05-01,Finisher (6–9),69.7,Unknown,2025-07-26,0,No,No,fever
+Bibani Marak,39,Bibani Marak,,Trained,Garo Gaon,5,,,1,,,,Nepal Cross,18 months,60,,Piglet,4,2,2,"Sira Tuhguri, Polish Tuhguri, Rice, Waste Food, Papaya",3 kg,"Sira Tuhguri, Polish Tuhguri, Rice, Waste Food, Papaya",,0.5 kg,2.5 kg,4 kg,3000,120,2,yes,45809,One dose,,yes,45930,,21 days,15,75,19500,no,,,50,F118,5,15,2024-08-01,Adult (12+),118.6,Unknown,2025-06-21,0,No,No,lameness
+,,,,,,,,,,1,,,,4 Months,20,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F119,7,2,2025-09-01,Grower (2–3),13.2,Unknown,2025-06-15,0,No,No,fever
+,,,,,,,,,,,2,,,,8,2 Months,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F120,10,6,2025-05-01,Finisher (6–9),72.6,Unknown,2025-05-19,0,No,No,fever
+,,,,,,,,,,,,1,,4 Months,20,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F121,5,5,2025-06-01,Grower (3–6),24.1,Unknown,2025-06-09,0,No,No,cough
+Bablu Daimary,40,Bablu Daimary,8011946153,no,Samloga,2,,,,1,,,Local,3 months,15,,Meat,,,,,,"Kosu, Tuhguri, Amita",,,,,1000,120,2,no,,,,yes,,,1 month,7,55,15000,No,,,50,F122,2,7,2025-04-01,Finisher (6–9),53.5,Unknown,2025-07-26,0,No,No,
+,,,,,,,,,,1,,,,4 months,20,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F123,2,4,2025-07-01,Grower (3–6),23.8,Unknown,2025-07-31,0,No,No,cough
+Jiteshwar Muchahary,41,Jiteshwar Muchahary,8135046245,no,Samloga,3,,,,,,1,Local,5 months,25,,Meat,,,,,,"Tuhguri, Mera, Kosu,Amita",,,,,1500,120,1,no,,,,1,,,1 month,7,60,20000,no,,,50,F124,3,7,2025-04-01,Finisher (6–9),48.5,Unknown,2025-09-12,0,No,No,
+,,,,,,,,,,,,1,,4 Months,20,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F125,9,3,2025-08-01,Grower (3–6),20.5,Unknown,2025-07-13,0,No,No,
+,,,,,,,,,,,,1,,4 Months,20,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F126,7,7,2025-04-01,Finisher (6–9),46.7,Unknown,2025-09-29,0,No,No,
+Khubha Brahma,42,Khubha Brahma,8822464505,Trained,Samloga,3,,,,1,,,Local,3 months,15,,Piglet,,,,,,"Bhusi, Kosu,Sapor,Mera, Rice",,,2 kg,,2600,180,2,no,,,,yes,45809,,1 month,9,75,39300,fever,acute,Die,40,F127,3,9,2025-02-01,Finisher (9–12),79.4,Unknown,2025-05-17,0,No,No,lameness
+,,,,,,,,,,,,1,,7 months,45,,Meat,,,,,,,,,,2.5 kg,,,,,,,,,,,,,,,,,,,F128,8,4,2025-07-01,Grower (3–6),21.3,Unknown,2025-06-01,0,No,No,diarrhea
+,,,,,,,,,,,,1,,8 months,52,,Meat,,,,,,,,,,2.5 kg,,,,,,,,,,,,,,,,,,,F129,1,10,2025-01-01,Finisher (9–12),89.8,Unknown,2025-10-02,0,No,No,diarrhea
+Rafel Ruta,43,Rafel Ruta,7896432167,Trained,Molangaon,15,,,,1,,,Hampshire Cross,12 months,120,,Piglet,10,6,4,"Kosu, Tuhguri, Mera, Waste food , Rice",6 kg,"Kosu, Tuhguri, Mera, Waste food , Rice",,,,6 kg,3150,360,4,no,,,,yes,45881,,3 months,10,60,15000,Viral fever,acute,Die,1000,F130,15,10,2025-01-01,Finisher (9–12),92,Unknown,2025-06-11,0,No,No,lameness
+,,,,,,,,,,1,,,,24 months,100,,Piglet,5,5,0,,,,,,,,,,,,,,,,,,,10,50,10000,Chiken Pokes,chronic,Survive,,F131,4,10,2025-01-01,Finisher (9–12),84.8,Unknown,2025-10-03,0,No,No,diarrhea
+,,,,,,,,,,,12,,,,15,3 months,Both,,,,,,,,10 kg,,,,,,,,,,,,,,,,,,,,,F132,8,7,2025-04-01,Finisher (6–9),54.5,Unknown,2025-06-22,0,No,No,lameness
+,,,,,,,,,,,,1,Ghungru,24 months,120,,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F133,9,5,2025-06-01,Grower (3–6),32.6,Unknown,2025-10-08,0,No,No,
+Johs Topno,44,Johs Topno,8811945970,no,Molangaon,12,,,,1,,,Local,,125,24 months,Meat,13,10,3,"Kosu, Tuhguri, Mera, Waste food , Rice",7 kg,"Kosu, Tuhguri, Mera, Waste food , Rice",,,,8 kg,3150,360,1,no,,,,yes,45809,,3 months,8,,20000,Viral Fever,,Die,200,F134,12,8,2025-03-01,Finisher (6–9),71.3,Unknown,2025-08-01,0,No,No,fever
+,,,,,,,,,,1,,,,,45,8 months,Piglet,,,,,,,,,,,,,,,,,,,,,,4,,2500,,,,,F135,5,4,2025-07-01,Grower (3–6),41.3,Unknown,2025-07-03,0,No,No,cough
+,,,,,,,,,,,10,,,,10,2 months,Both,,,,,,,3 kg,,,,,,,,,,,,,,,,,,,,,,F136,9,7,2025-04-01,Finisher (6–9),46.3,Unknown,2025-06-21,0,No,No,
+Hermon Sanga,45,Hermon Sanga,8138464432,Trained,Molangaon,11,,,,1,,,Local,18 months,100,,Piglet,14,9,5,"Kosu, Tuhguri, Waste food",8 kg,"Kosu, Tuhguri, Waste food",,,,6 kg,,180,2,no,,,,yes,45809,,3 months,12,60,13000,Viral Fever,,Die,100,F137,11,12,2024-11-01,Adult (12+),110.9,Unknown,2025-08-12,0,No,No,fever
+,,,,,,,,,,,9,,,,,2 Days,Both,,,,,,,,,,,,,,,,,,,,,,12,70,13000,,,,,F138,9,12,2024-11-01,Adult (12+),114.2,Unknown,2025-05-19,0,No,No,lameness
+,,,,,,,,,,,,1,,5 months,20,,Meat,,,,,,,,,5 kg,,,,,,,,,,,,,,,,,,,,F139,4,2,2025-09-01,Grower (2–3),14,Unknown,2025-06-13,0,No,No,
+Sanjit Basumatary,46,Sanjit Basumatary,8474083009,Trained,Thekeraloga,4,,,,1,,,Local,12 months,70,,Meat,2,2,0,"Kosu, Tuhguri,Waste Vegetables, Mera",5 kg,"Kosu, Tuhguri,Waste Vegetables, Mera",,,5kg,,4000,120,1,,,,,yes,,,21 days,8,60,20000,Anorexia,acute,survive,10,F140,4,8,2025-03-01,Finisher (6–9),62.1,Unknown,2025-09-17,0,No,No,
+,,,,,,,,,,1,,,,5 months,30,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F141,9,12,2024-11-01,Adult (12+),125,Unknown,2025-06-30,0,No,No,
+,,,,,,,,,,1,,,,5 months,30,,Piglet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F142,3,6,2025-05-01,Finisher (6–9),46.5,Unknown,2025-06-20,0,No,No,
+,,,,,,,,,,,,1,,8 months,60,,Meat,,,,,,,,,,4 kg,,,,,,,,,,,,,,,,,,,F143,3,9,2025-02-01,Finisher (9–12),84.3,Unknown,2025-08-27,0,No,No,
+Heiren Daimary,47,Heiren Daimary,9365742412,Trained,Thekeraloga,8,,,1,,,,Local,24 months,80,,Piglet,9,8,1,"Kosu, Tuhguri, Sapor, Mera",8 kg,"Kosu, Tuhguri, Sapor, Mera",,,6 kg,,4000,420,2,No,,,,Yes,45901,,1 month,12,50,14000,No,,,40,F144,8,12,2024-11-01,Adult (12+),131.4,Unknown,2025-06-19,0,No,No,lameness
+,,,,,,,,,,,,,,3 months,20,,Both,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F145,7,3,2025-08-01,Grower (3–6),22.5,Unknown,2025-05-23,0,No,No,diarrhea
+Lakhiram Mech,48,Lakhiram Mech,9707732400,Trained,Thekeraloga,5,,,,1,,,Local,10 months,55,,Piglet,5,4,1,"Breeder,Kosu, Tuhguri",7 kg,"Kosu, Tuhguri, Godrej",,,,,4000,420,2,no,,,,yes,,,,,,,Viral fever,chronic,Die,,F146,5,6,2025-05-01,Finisher (6–9),70,Unknown,2025-06-06,0,No,No,
+,,,,,,,,,,,4,,,,,7 days,both,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F147,7,6,2025-05-01,Finisher (6–9),46.6,Unknown,2025-06-15,0,No,No,lameness
+Jimki Basumatary,49,Jimki Basumatary,7086789908,Trained,Thekeraloga,10,,,,1,,,Local,10 months,40,,Piglet,8,8,0,"Kosu, Tuhguri,Waste Food, Mera",6 kg,"Kosu, Tuhguri,Waste Food, Mera",,2 kg,,,1200,300,2,no,,,,yes,,,15 days,9,50,12000,,,,20,F148,10,9,2025-02-01,Finisher (9–12),98.1,Unknown,2025-07-07,0,No,No,diarrhea
+,,,,,,,,,,,8,,,,,4 days,both,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F149,2,12,2024-11-01,Adult (12+),105.9,Unknown,2025-09-07,0,No,No,diarrhea
+,,,,,,,,,,,,1,,,10,2 months,Meat,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F150,9,7,2025-04-01,Finisher (6–9),70.3,Unknown,2025-06-09,0,No,No,
+Someshwar Basumatary,50,Someshwar Basumatary,9954458346,Trained,Thekeraloga,11,,,,1,,,Local,12 months,65,,Piglet,13,11,2,"Kosu, Tuhguri, Amita, Mera, Godrej",6 kg,"Kosu, Tuhguri, Amita, Mera, Godrej",,,,,2000,180,1,no,,,,yes,45901,,1 month,2,8,3300,,,,20,F151,11,2,2025-09-01,Grower (2–3),19.2,Unknown,2025-08-22,0,No,No,
+,,,,,,,,,,1,,,,11 months,60,,Piglet,3,3,0,,,,,,,,,,,,,,,,,,,10,60,18000,,,,,F152,2,10,2025-01-01,Finisher (9–12),99.5,Unknown,2025-07-24,0,No,No,diarrhea
+,,,,,,,,,,,9,,,,,3 months,both,,,,,,,,,6 kg,,,,,,,,,,,,,,,,,,,,F153,9,6,2025-05-01,Finisher (6–9),69.1,Unknown,2025-08-30,0,No,No,
