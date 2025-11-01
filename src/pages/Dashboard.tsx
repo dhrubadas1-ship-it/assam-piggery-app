@@ -13,9 +13,10 @@ import MarketPriceChart from "@/components/MarketPriceChart";
 import ProductsPage from "@/pages/ProductsPage";
 import PigRecordsPage from "@/pages/PigRecordsPage"; // Import the new PigRecordsPage
 import KpiCards from "@/components/KpiCards"; // Import the new KpiCards component
+import OffersPage from "@/pages/OffersPage"; // Import the new OffersPage
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
-import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut, PawPrint } from "lucide-react"; // Replaced Pig with PawPrint icon
+import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut, PawPrint, Gift } from "lucide-react"; // Added Gift icon
 import { supabase } from "@/lib/supabaseClient";
 import { showSuccess, showError } from "@/utils/toast";
 
@@ -31,9 +32,9 @@ const sidebarNavItems = [
     icon: Users,
   },
   {
-    title: "Pig Records", // New sidebar item
+    title: "Pig Records",
     href: "/dashboard/pig-records",
-    icon: PawPrint, // Using the PawPrint icon
+    icon: PawPrint,
   },
   {
     title: "Illness Prediction",
@@ -54,6 +55,11 @@ const sidebarNavItems = [
     title: "Vet Visits",
     href: "/dashboard/visits",
     icon: CalendarDays,
+  },
+  {
+    title: "Offers", // New sidebar item for Offers
+    href: "/dashboard/offers",
+    icon: Gift, // Using the Gift icon
   },
   {
     title: "Settings",
@@ -90,8 +96,7 @@ const Dashboard: React.FC = () => {
             <p className="text-muted-foreground">
               Here's an overview of your business operations.
             </p>
-            <KpiCards /> {/* Add the KPI cards here */}
-            {/* Using a grid to display multiple charts side-by-side on larger screens */}
+            <KpiCards />
             <div className="grid gap-6 md:grid-cols-2">
               <OverviewChart />
               <FarmersDistributionChart />
@@ -108,7 +113,7 @@ const Dashboard: React.FC = () => {
             <FarmersTable />
           </div>
         );
-      case "/dashboard/pig-records": // New case for Pig Records
+      case "/dashboard/pig-records":
         return <PigRecordsPage />;
       case "/dashboard/illness":
         return (
@@ -134,6 +139,8 @@ const Dashboard: React.FC = () => {
         return <ProductsPage />;
       case "/dashboard/visits":
         return <VetVisitsPage />;
+      case "/dashboard/offers": // New case for Offers page
+        return <OffersPage />;
       case "/dashboard/settings":
         return (
           <div className="space-y-6">
