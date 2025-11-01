@@ -5,7 +5,7 @@ import Papa from "papaparse";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip, Legend } from "recharts";
 
-interface DistrictData {
+interface VillageData {
   name: string;
   value: number;
 }
@@ -14,7 +14,7 @@ interface DistrictData {
 const COLORS = ["#0088FE", "#00C49F", "#FFBB28", "#FF8042", "#A28DFF", "#FF6F61", "#6B5B95", "#83A6ED", "#8DD1E1", "#82CA9D"];
 
 const FarmersDistributionChart: React.FC = () => {
-  const [data, setData] = useState<DistrictData[]>([]);
+  const [data, setData] = useState<VillageData[]>([]);
 
   useEffect(() => {
     fetch("/src/data/Piggery_CSS.csv")
@@ -24,18 +24,18 @@ const FarmersDistributionChart: React.FC = () => {
           header: true,
           skipEmptyLines: true,
           complete: (results) => {
-            // Assuming the CSV has a column named 'District'
-            const farmersData = results.data as { District?: string }[];
-            const districtCounts: { [key: string]: number } = {};
+            // Assuming the CSV has a column named 'Village'
+            const farmersData = results.data as { Village?: string }[];
+            const villageCounts: { [key: string]: number } = {};
 
             farmersData.forEach((farmer) => {
-              if (farmer.District) {
-                districtCounts[farmer.District] = (districtCounts[farmer.District] || 0) + 1;
+              if (farmer.Village) {
+                villageCounts[farmer.Village] = (villageCounts[farmer.Village] || 0) + 1;
               }
             });
 
-            const chartData: DistrictData[] = Object.entries(districtCounts).map(([district, count]) => ({
-              name: district,
+            const chartData: VillageData[] = Object.entries(villageCounts).map(([village, count]) => ({
+              name: village,
               value: count,
             }));
             setData(chartData);
@@ -50,7 +50,7 @@ const FarmersDistributionChart: React.FC = () => {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Farmers Distribution by District</CardTitle>
+        <CardTitle>Farmers Distribution by Village</CardTitle>
       </CardHeader>
       <CardContent>
         <div className="h-[300px]">
@@ -64,7 +64,7 @@ const FarmersDistributionChart: React.FC = () => {
                 outerRadius={100}
                 fill="#8884d8"
                 dataKey="value"
-                // Display district name and percentage on the pie slices
+                // Display village name and percentage on the pie slices
                 label={({ name, percent }) => `${name} ${(percent * 100).toFixed(0)}%`}
               >
                 {data.map((entry, index) => (
