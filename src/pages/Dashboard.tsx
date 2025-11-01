@@ -6,7 +6,7 @@ import { SidebarNav } from "@/components/SidebarNav";
 import FarmersTable from "@/components/FarmersTable";
 import OverviewChart from "@/components/OverviewChart";
 import { Separator } from "@/components/ui/separator";
-import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings } from "lucide-react"; // Added this import
+import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings } from "lucide-react";
 
 const sidebarNavItems = [
   {
@@ -129,7 +129,7 @@ const Dashboard: React.FC = () => {
   };
 
   return (
-    <div className="hidden space-y-6 p-10 pb-16 md:block">
+    <div className="space-y-6 p-10 pb-16 md:block"> {/* Removed 'hidden' class */}
       <div className="space-y-0.5">
         <h2 className="text-2xl font-bold tracking-tight">Assam Piggery App</h2>
         <p className="text-muted-foreground">
