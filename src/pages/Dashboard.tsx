@@ -1,16 +1,17 @@
 "use client";
 
 import React from "react";
-import { useLocation, useNavigate } from "react-router-dom"; // Import useNavigate
+import { useLocation, useNavigate } from "react-router-dom";
 import { MadeWithDyad } from "@/components/made-with-dyad";
 import { SidebarNav } from "@/components/SidebarNav";
 import FarmersTable from "@/components/FarmersTable";
 import OverviewChart from "@/components/OverviewChart";
-import IllnessPredictionForm from "@/components/IllnessPredictionForm"; // Import the new component
+import FarmersDistributionChart from "@/components/FarmersDistributionChart"; // Import the new chart component
+import IllnessPredictionForm from "@/components/IllnessPredictionForm";
 import { Separator } from "@/components/ui/separator";
-import { Button } from "@/components/ui/button"; // Import Button
-import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut } from "lucide-react"; // Import LogOut icon
-import { supabase } from "@/lib/supabaseClient"; // Import supabase client
+import { Button } from "@/components/ui/button";
+import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut } from "lucide-react";
+import { supabase } from "@/lib/supabaseClient";
 import { showSuccess, showError } from "@/utils/toast";
 
 const sidebarNavItems = [
@@ -53,7 +54,7 @@ const sidebarNavItems = [
 
 const Dashboard: React.FC = () => {
   const location = useLocation();
-  const navigate = useNavigate(); // Initialize useNavigate
+  const navigate = useNavigate();
   const currentPath = location.pathname;
 
   const handleLogout = async () => {
@@ -63,7 +64,7 @@ const Dashboard: React.FC = () => {
         showError(error.message);
       } else {
         showSuccess("Logged out successfully!");
-        navigate("/login"); // Redirect to login page after logout
+        navigate("/login");
       }
     } catch (error: any) {
       showError(error.message);
@@ -79,7 +80,11 @@ const Dashboard: React.FC = () => {
             <p className="text-muted-foreground">
               Here's an overview of your business operations.
             </p>
-            <OverviewChart />
+            {/* Using a grid to display multiple charts side-by-side on larger screens */}
+            <div className="grid gap-6 md:grid-cols-2">
+              <OverviewChart />
+              <FarmersDistributionChart /> {/* Render the new chart here */}
+            </div>
           </div>
         );
       case "/dashboard/farmers":
@@ -99,7 +104,7 @@ const Dashboard: React.FC = () => {
             <p className="text-muted-foreground">
               Enter details below to get a prediction on potential pig illnesses.
             </p>
-            <IllnessPredictionForm /> {/* Render the new component here */}
+            <IllnessPredictionForm />
           </div>
         );
       case "/dashboard/market":
