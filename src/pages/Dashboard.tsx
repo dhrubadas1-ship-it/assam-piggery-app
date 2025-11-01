@@ -6,6 +6,7 @@ import { SidebarNav } from "@/components/SidebarNav";
 import FarmersTable from "@/components/FarmersTable";
 import OverviewChart from "@/components/OverviewChart";
 import { Separator } from "@/components/ui/separator";
+import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings } from "lucide-react"; // Added this import
 
 const sidebarNavItems = [
   {
