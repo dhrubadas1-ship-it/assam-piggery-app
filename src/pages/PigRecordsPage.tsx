@@ -8,6 +8,9 @@ import { format } from "date-fns";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button"; // Import Button
+import { Edit } from "lucide-react"; // Import Edit icon
+import PigDetailsDialog from "@/components/PigDetailsDialog"; // Import the new dialog component
 
 interface PigRecord {
   id: string;
@@ -15,7 +18,7 @@ interface PigRecord {
   birthDate: Date;
   initialWeight: number;
   status: string;
-  farmerName: string; // Added farmerName to the interface
+  farmerName: string;
 }
 
 const PigRecordsPage: React.FC = () => {
@@ -25,8 +28,23 @@ const PigRecordsPage: React.FC = () => {
     { id: "PIG003", breed: "Landrace", birthDate: new Date("2023-03-10"), initialWeight: 11.8, status: "Vaccinated", farmerName: "Amit Kumar" },
   ]);
 
+  const [isDialogOpen, setIsDialogOpen] = useState(false);
+  const [selectedPig, setSelectedPig] = useState<PigRecord | null>(null);
+
   const handleAddPig = (newPigData: { id: string; breed: string; birthDate: Date; initialWeight: number; status: string; farmerName: string }) => {
     setPigRecords((prevRecords) => [...prevRecords, newPigData].sort((a, b) => a.birthDate.getTime() - b.birthDate.getTime()));
+  };
+
+  const handleEditClick = (pig: PigRecord) => {
+    setSelectedPig(pig);
+    setIsDialogOpen(true);
+  };
+
+  const handleSavePig = (updatedPig: PigRecord) => {
+    setPigRecords((prevRecords) =>
+      prevRecords.map((pig) => (pig.id === updatedPig.id ? updatedPig : pig))
+    );
+    setSelectedPig(null);
   };
 
   return (
@@ -56,8 +74,9 @@ const PigRecordsPage: React.FC = () => {
                       <TableHead>Breed</TableHead>
                       <TableHead>Birth Date</TableHead>
                       <TableHead>Initial Weight (kg)</TableHead>
-                      <TableHead>Farmer Name</TableHead> {/* New TableHead */}
+                      <TableHead>Farmer Name</TableHead>
                       <TableHead>Status</TableHead>
+                      <TableHead className="text-right">Actions</TableHead> {/* New TableHead for actions */}
                     </TableRow>
                   </TableHeader>
                   <TableBody>
@@ -67,11 +86,17 @@ const PigRecordsPage: React.FC = () => {
                         <TableCell>{pig.breed}</TableCell>
                         <TableCell>{format(pig.birthDate, "PPP")}</TableCell>
                         <TableCell>{pig.initialWeight.toFixed(1)}</TableCell>
-                        <TableCell>{pig.farmerName}</TableCell> {/* New TableCell */}
+                        <TableCell>{pig.farmerName}</TableCell>
                         <TableCell>
-                          <Badge variant={pig.status === "Healthy" ? "default" : "secondary"}>
+                          <Badge variant={pig.status === "Healthy" ? "default" : pig.status === "Vaccinated" ? "secondary" : "destructive"}>
                             {pig.status}
                           </Badge>
+                        </TableCell>
+                        <TableCell className="text-right">
+                          <Button variant="ghost" size="sm" onClick={() => handleEditClick(pig)}>
+                            <Edit className="h-4 w-4" />
+                            <span className="sr-only">Edit {pig.id}</span>
+                          </Button>
                         </TableCell>
                       </TableRow>
                     ))}
@@ -82,6 +107,12 @@ const PigRecordsPage: React.FC = () => {
           </CardContent>
         </Card>
       </div>
+      <PigDetailsDialog
+        open={isDialogOpen}
+        onOpenChange={setIsDialogOpen}
+        pig={selectedPig}
+        onSave={handleSavePig}
+      />
     </div>
   );
 };
