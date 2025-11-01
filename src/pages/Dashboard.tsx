@@ -14,7 +14,7 @@ import ProductsPage from "@/pages/ProductsPage";
 import PigRecordsPage from "@/pages/PigRecordsPage"; // Import the new PigRecordsPage
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
-import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut, Pig } from "lucide-react"; // Import Pig icon
+import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut, PawPrint } from "lucide-react"; // Replaced Pig with PawPrint icon
 import { supabase } from "@/lib/supabaseClient";
 import { showSuccess, showError } from "@/utils/toast";
 
@@ -32,7 +32,7 @@ const sidebarNavItems = [
   {
     title: "Pig Records", // New sidebar item
     href: "/dashboard/pig-records",
-    icon: Pig, // Using the Pig icon
+    icon: PawPrint, // Using the PawPrint icon
   },
   {
     title: "Illness Prediction",
