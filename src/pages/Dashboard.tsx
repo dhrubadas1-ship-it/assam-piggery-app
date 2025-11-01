@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { useLocation } from "react-router-dom"; // Import useLocation
 import { MadeWithDyad } from "@/components/made-with-dyad";
 import { SidebarNav } from "@/components/SidebarNav";
 import FarmersTable from "@/components/FarmersTable";
@@ -47,10 +48,11 @@ const sidebarNavItems = [
 ];
 
 const Dashboard: React.FC = () => {
-  const location = window.location.pathname;
+  const location = useLocation(); // Use useLocation hook
+  const currentPath = location.pathname; // Get the current path from useLocation
 
   const renderContent = () => {
-    switch (location) {
+    switch (currentPath) { // Use currentPath for switch
       case "/dashboard":
         return (
           <div className="space-y-6">
@@ -129,7 +131,7 @@ const Dashboard: React.FC = () => {
   };
 
   return (
-    <div className="space-y-6 p-10 pb-16 md:block"> {/* Removed 'hidden' class */}
+    <div className="space-y-6 p-10 pb-16 md:block">
       <div className="space-y-0.5">
         <h2 className="text-2xl font-bold tracking-tight">Assam Piggery App</h2>
         <p className="text-muted-foreground">
