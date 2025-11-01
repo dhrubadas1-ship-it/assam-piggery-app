@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { useLocation, useNavigate } => "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { MadeWithDyad } from "@/components/made-with-dyad";
 import { SidebarNav } from "@/components/SidebarNav";
 import FarmersTable from "@/components/FarmersTable";
