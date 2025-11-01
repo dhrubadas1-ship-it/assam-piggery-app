@@ -9,7 +9,8 @@ import OverviewChart from "@/components/OverviewChart";
 import FarmersDistributionChart from "@/components/FarmersDistributionChart";
 import IllnessPredictionForm from "@/components/IllnessPredictionForm";
 import VetVisitsPage from "@/pages/VetVisitsPage";
-import MarketPriceChart from "@/components/MarketPriceChart"; // Import the new MarketPriceChart
+import MarketPriceChart from "@/components/MarketPriceChart";
+import ProductsPage from "@/pages/ProductsPage"; // Import the new ProductsPage
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
 import { PiggyBank, Stethoscope, LineChart, ShoppingBag, CalendarDays, Users, Settings, LogOut } from "lucide-react";
@@ -116,18 +117,11 @@ const Dashboard: React.FC = () => {
             <p className="text-muted-foreground">
               Get insights into market prices for pigs.
             </p>
-            <MarketPriceChart /> {/* Render the new MarketPriceChart */}
+            <MarketPriceChart />
           </div>
         );
       case "/dashboard/products":
-        return (
-          <div className="space-y-6">
-            <h2 className="text-2xl font-bold tracking-tight">Feed & Medicine Store</h2>
-            <p className="text-muted-foreground">
-              Manage inventory and sales of feed and medicine. (Requires backend)
-            </p>
-          </div>
-        );
+        return <ProductsPage />; {/* Render the new ProductsPage */}
       case "/dashboard/visits":
         return <VetVisitsPage />;
       case "/dashboard/settings":
